@@ -1,1 +1,18 @@
-Esta es la página de la práctica 1
+# ÍNDICE
+* Documentación técnica
+  * Servidor (Back-end)
+  * Front-end
+* Manual de usuario
+* Mejoras
+# DOCUMENTACIÓN TÉCNICA
+La práctica consiste en crear una tienda online que sea lanzada al navegador mediante un servidor. He decidido crear la tienda en base a lo que sería una tienda de venta de figuras funko. A continuación se describe cómo se ha realizado cada una de las partes (servidor y front-end).
+## Servidor (Back-end)
+El servidor está realizado sobre javascript en el archivo *tienda.js*
+## Front-end
+El front-end es la parte vistosa y creativa de la pŕactica. Como se ha descrito anteriormente, el front-end es una tienda online de venta de funko llamada **SUPERFUNKO** programada en el archivo *front-end.html*. Una vez se carga a la página, visualizando su contenido, se puede acceder a los tres productos que se presentan en la página principal. Cada uno tiene su propia página que tiene una descripción del producto, su precio y un enlace de vuelta a la página principal. El estilo de la página viene dado por el archivo *front-end.css*.
+# MANUAL DE USUARIO
+# MEJORAS
+# AUTOR
+Víctor Hidalgo Ortega
+# LICENCIA
+![](https://github.com/VictorHidalgo2/LTAW-Practicas/blob/main/P0/Logo-cc-by-sa.svg)
