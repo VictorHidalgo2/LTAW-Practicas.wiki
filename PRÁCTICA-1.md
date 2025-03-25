@@ -38,7 +38,7 @@ En el caso de haber algún error en la solicitud de algún recurso, el servidor 
 
 Si se hace click sobre la imagen de cualquiera de los productos, se le solicitará al servidor una nueva página que te lleve a la pagina *productoX.html* siendo *X* el número del producto, en función del producto seleccionado. Si no falta ningún recurso, la solicitud se verá así:
 
-<img src="https://github.com/VictorHidalgo2/LTAW-Practicas/blob/main/captura_producto.png" width = "700px"/>
+<img src="https://github.com/VictorHidalgo2/LTAW-Practicas/blob/main/captura_producto.png" width = "500px"/>
 
 También, las páginas de los productos tienen un enlace de vuelta a la página principal.
 
