@@ -20,14 +20,27 @@ Después de declarar los módulos y el puerto, una función se encarga de imprim
 El **front-end** es la parte vistosa y creativa de la pŕactica. Como se ha descrito anteriormente, el front-end es una tienda online de venta de funko llamada **SUPERFUNKO** que puede verse en el archivo *front-end.html*. Una vez se carga a la página, visualizando su contenido, se puede acceder a los tres productos que se presentan en la página principal. Cada uno tiene su propia página (*producto1.html*, *producto2.html* y *producto3.html*) que tiene una descripción del producto, su precio y un enlace de vuelta a la página principal. Tanto el estilo de la página principal como el de cada una de las páginas de los productos viene dado por el archivo *front-end.css*.
 
 # MANUAL DE USUARIO
-Para comenzar con la ejecución del servidor (back-end) lo primero es ejecutar *tienda.js* en el terminal de la siguiente forma:
+Para comenzar con la ejecución del servidor (back-end) lo primero es ejecutar *tienda.js*. Debemos escribir en el terminal, en la ubicación donde se encuentre el servidor, lo siguiente:
 
-**PANTALLAZO DEL TERMINAL**
+`node tienda.js`
 
-Al ejecutar la orden, nuestro servidor quedará escuchando las peticiones en el puerto 8001. Al introducir la url dada por la orden en el navegador:
+Al ejecutar la orden, nuestro servidor quedará escuchando las peticiones en el puerto 8001.
+
+![](https://github.com/VictorHidalgo2/LTAW-Practicas/blob/main/captura_server.png)
+
+Al introducir la url dada por la orden en el navegador:
 1. En el terminal aparecerán los recursos solicitados por el navegador y dados por el servidor
 2. En el navegador podremos ver, si no hay errores, la página principal (front-end).
 En el caso de haber algún error en la solicitud de algún recurso, el servidor lanzará la página *error.html* donde aparecerá un mensaje de error, indicando que algo no ha ido bien y el recurso que falta. Una vez implementado el recurso de nuevo, la página principal podrá verse correctamente
+
+| ![](https://github.com/VictorHidalgo2/LTAW-Practicas/blob/main/captura_solicitudes.png) | <img src="https://github.com/VictorHidalgo2/LTAW-Practicas/blob/main/captura_front-end.png" width = "800px"/> |
+|-----------|-----------|
+
+Si se hace click sobre la imagen de cualquiera de los productos, se le solicitará al servidor una nueva página que te lleve a la pagina *productoX.html* siendo *X* el número del producto, en función del producto seleccionado. Si no falta ningún recurso, la solicitud se verá así:
+
+<img src="https://github.com/VictorHidalgo2/LTAW-Practicas/blob/main/captura_producto.png" width = "700px"/>
+
+También, las páginas de los productos tienen un enlace de vuelta a la página principal.
 
 # MEJORAS
 
