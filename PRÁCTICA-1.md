@@ -42,8 +42,6 @@ Si se hace click sobre la imagen de cualquiera de los productos, se le solicitar
 
 También, las páginas de los productos tienen un enlace de vuelta a la página principal.
 
-# MEJORAS
-
 # AUTOR
 Víctor Hidalgo Ortega
 
