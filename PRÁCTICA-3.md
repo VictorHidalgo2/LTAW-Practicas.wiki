@@ -20,6 +20,10 @@ Cada mensaje enviado por uno de los participantes será visible para el resto. E
 Cuando el servidor detecta que llega un mensaje que empieza por el carácter '/', lo interpretará como un comando y lo procesará (pero no lo enviará al resto de usuarios del chat). El resto de mensjaes que no sean comandos sí los re-enviará a los participantes del chat
 
 # MANUAL DE USUARIO
+1. Debes instalar Node.js en tu SO. Puedes instalarlo [aquí](https://nodejs.org/en)
+2. Descarga la carpeta P3 y abre un terminal en la misma ubicación de P3.
+3. Ejecuta en el terminal `node server.js` y abre el navegador en [https://localhost:8080/](https://localhost:8080/)
+
 Para comenzar con el chat debes registrarte con un nombre de usuario. Si es un nombre ya usado, no t dejará avanzar.
 ![](https://github.com/VictorHidalgo2/LTAW-Practicas/blob/main/cap1_practica%203.png)
 Una vez introducido el nombre, debemos pulsar en "LOGIN".
