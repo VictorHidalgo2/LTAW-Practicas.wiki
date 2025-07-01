@@ -23,16 +23,23 @@ Cuando el servidor detecta que llega un mensaje que empieza por el carácter '/'
 Para comenzar con el chat debes registrarte con un nombre de usuario. Si es un nombre ya usado, no t dejará avanzar.
 ![](https://github.com/VictorHidalgo2/LTAW-Practicas/blob/main/cap1_practica%203.png)
 Una vez introducido el nombre, debemos pulsar en "LOGIN".
+
 ![](https://github.com/VictorHidalgo2/LTAW-Practicas/blob/main/cap2_practica%203.png)
 Esta es la página principal del chat. Aquí se mostrarán todos los mensajes de los usuarios conectados y el servidor indicando conexiones y desconexiones. Se pueden enviar, como se mostrará más adelante, mensajes al servidor del tipo comando para mostrar ciertas funciones. Estos mensajes sólo serán visualizados por el usuario que lo ejecute.
 
 ![](https://github.com/VictorHidalgo2/LTAW-Practicas/blob/main/cap3_practica%203.png)
+Aquí se pueden observar los comandos del servidor y su función. (Aunque el comando diga que no hay usuarios pero se observen dos es porque se han conectado posteriormente al envío del comando).
 
 ![](https://github.com/VictorHidalgo2/LTAW-Practicas/blob/main/cap4_practica%203.png)
+Ahora se pueden observar los usuarios conectados en ese momento
 
 ![](https://github.com/VictorHidalgo2/LTAW-Practicas/blob/main/cap5_practica%203.png)
 
-#MEJORAS
+# MEJORAS
+Se han añadido las siguientes mejoras: 
+* Se muestran los usuarios conectados
+* Se pueden enviar mensajes privados a otros usuarios pulsando sobre sus nombres en la barra lateral de usuarios conectados.
+* Esos mismos mensajes no leídos quedan indicados mediante un pequeño índice sobre el nombre del usuario que te ha enviado un mensaje.
 
 # AUTOR
 Víctor Hidalgo Ortega
