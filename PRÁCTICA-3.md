@@ -20,7 +20,19 @@ Cada mensaje enviado por uno de los participantes será visible para el resto. E
 Cuando el servidor detecta que llega un mensaje que empieza por el carácter '/', lo interpretará como un comando y lo procesará (pero no lo enviará al resto de usuarios del chat). El resto de mensjaes que no sean comandos sí los re-enviará a los participantes del chat
 
 # MANUAL DE USUARIO
+Para comenzar con el chat debes registrarte con un nombre de usuario. Si es un nombre ya usado, no t dejará avanzar.
+![](https://github.com/VictorHidalgo2/LTAW-Practicas/blob/main/cap1_practica%203.png)
+Una vez introducido el nombre, debemos pulsar en "LOGIN".
+![](https://github.com/VictorHidalgo2/LTAW-Practicas/blob/main/cap2_practica%203.png)
+Esta es la página principal del chat. Aquí se mostrarán todos los mensajes de los usuarios conectados y el servidor indicando conexiones y desconexiones. Se pueden enviar, como se mostrará más adelante, mensajes al servidor del tipo comando para mostrar ciertas funciones. Estos mensajes sólo serán visualizados por el usuario que lo ejecute.
 
+![](https://github.com/VictorHidalgo2/LTAW-Practicas/blob/main/cap3_practica%203.png)
+
+![](https://github.com/VictorHidalgo2/LTAW-Practicas/blob/main/cap4_practica%203.png)
+
+![](https://github.com/VictorHidalgo2/LTAW-Practicas/blob/main/cap5_practica%203.png)
+
+#MEJORAS
 
 # AUTOR
 Víctor Hidalgo Ortega
