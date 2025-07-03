@@ -3,8 +3,10 @@
 # ÍNDICE
 
 * [Documentación técnica](#Documentacion-técnica)
+  * [main.js: servidor y backend de Electron](#mainjs-servidor-y-backend-de-electron)
+  * [renderer.js: interfaz de administración en Electron](#rendererjs-interfaz-de-administración-en-electron)
+  * [renderer_UI.js: UI de chat y envío de mensajes](#renderer_uijs-ui-de-chat-y-envío-de-mensajes)
 * [Manual de usuario](#Manual-de-usuario)
-* [Mejoras](#Mejoras)
 
 # DOCUMENTACIÓN TÉCNICA
 La práctica consiste en convertir el servidor de Chat de la práctica 3 en una aplicación Electron nativa. Debe tener una interfaz gráfica que muestre la siguiente información:
