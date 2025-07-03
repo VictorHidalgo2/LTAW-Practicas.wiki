@@ -1,7 +1,7 @@
 ## [Home](https://github.com/VictorHidalgo2/LTAW-Practicas/wiki)
-* Indice
-* CV
-* Licencia
+* [Indice](https://github.com/VictorHidalgo2/LTAW-Practicas/wiki#índice)
+* [CV](https://github.com/VictorHidalgo2/LTAW-Practicas/wiki#quién-es-víctor-hidalgo)
+* [Licencia](https://github.com/VictorHidalgo2/LTAW-Practicas/wiki#licencia)
 ## Prácticas
 
 * [Práctica 1](https://github.com/VictorHidalgo2/LTAW-Practicas/wiki/PR%C3%81CTICA-1)
