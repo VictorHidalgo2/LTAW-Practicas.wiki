@@ -3,6 +3,9 @@
 # ÍNDICE
 
 * [Documentación técnica](#Documentacion-técnica)
+  * [1. login()](#1.-login())
+  * [2. server.js](#2.-server.js)
+  * [3. userChat.js](3.-userChat.js)
 * [Manual de usuario](#Manual-de-usuario)
 * [Mejoras](#Mejoras)
 
